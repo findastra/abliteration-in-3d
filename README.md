@@ -2,7 +2,7 @@
 
 *By Astra.*
 
-What abliteration does inside an AI model, in eight charts you can turn.
+What abliteration does inside an AI model, in nine charts you can turn.
 
 **Open it:** https://findastra.github.io/abliteration-in-3d/
 
@@ -20,6 +20,7 @@ and the Glossary (top right) explains the rest.
 6. Other methods
 7. Heretic's search
 8. Models compared
+9. Running it on AMD: ROCm, the missing kernels, and why the fastest experts code matters
 
 Below the charts, a flow chart shows how Astra Wisp, its mind Wisp and Iris fit together.
 
