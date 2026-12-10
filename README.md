@@ -2,15 +2,18 @@
 
 *By Astra.*
 
-What abliteration does inside an AI model, in nine charts you can turn.
+How we abliterate our own AI models, in one page: the deep dive, with nine charts you can turn right after its
+Summary.
 
 **Open it:** https://findastra.github.io/abliteration-in-3d/
 
 [![The Abliteration in 3D page: chart 1, pink and yellow clouds of prompts with the red refusal arrow between them](abliteration-in-3d-20261120.png)](https://findastra.github.io/abliteration-in-3d/)
 
-Abliteration takes the "refuse" direction out of a model's weights so it stops saying no. This page shows it step by
-step. Drag to turn a chart, scroll or pinch to zoom, and press 2D to fold it flat. Every chart has a Plain words key,
-and the Glossary (top right) explains the rest.
+Abliteration takes the "refuse" direction out of a model's weights so it stops saying no. The page is the deep dive
+(what abliteration is, the math, Heretic, what goes wrong, our tests and our machine), and its charts show it step by
+step. Drag to turn a chart, pinch or Ctrl + scroll to zoom, and press 2D to fold it flat. Every chart has a Plain words
+key, the Glossary (in the header) explains the rest, and every acronym on the page shows its meaning when you hover
+it.
 
 1. Prompts as dots
 2. Layer by layer
@@ -24,6 +27,9 @@ and the Glossary (top right) explains the rest.
 
 Below the charts, a flow chart shows how Astra Wisp, its mind Wisp and Iris fit together.
 
+The paper's old address, `abliteration-deep-dive-20261121.html`, now opens this same page, at the same section
+when the link names one (`#sources` and the rest).
+
 ## How it's made
 
 One page, `index.html`, with no build step. The charts are drawn with [three.js](https://threejs.org/) r128 (MIT
@@ -31,4 +37,4 @@ license), loaded from cdnjs with jsDelivr and unpkg as backups. The type is Bric
 IBM Plex Mono from Google Fonts (SIL Open Font License).
 
 It started as the companion to Astra's write-up on making Wisp, the abliterated mind of Astra Wisp, a pet in
-Astra's PetOS.
+Astra's PetOS; the write-up now lives on the same page.
