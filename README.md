@@ -2,7 +2,7 @@
 
 *By Astra.*
 
-How we abliterate our own AI models, in one page: the deep dive, with eight charts you can turn right after its
+How we abliterate our own AI models, in one page: the deep dive, with nine charts you can turn right after its
 Summary.
 
 **Open it:** https://findastra.github.io/abliteration-in-3d/
@@ -23,6 +23,7 @@ it.
 6. Other methods
 7. Heretic's search
 8. Models compared
+9. Running it on AMD: ROCm, the missing kernels, and why the fastest experts code matters
 
 Below the charts, a flow chart shows how Astra Wisp, its mind Wisp and Iris fit together.
 
