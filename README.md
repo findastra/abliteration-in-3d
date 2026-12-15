@@ -39,7 +39,8 @@ successor, and it is not affiliated with or endorsed by Heretic's author or by t
 Heretic on, [Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic). Its research target is Qwen4, pending
 architecture compatibility verification. Its methods, results and charts are written up and drawn here; its code,
 settings and scores are in [heretic-on-strix-halo](https://github.com/findastra/heretic-on-strix-halo) until it has a
-repository of its own. Heretic's attribution and license (AGPL-3.0) are kept.
+repository of its own. Heretic's attribution and license (AGPL-3.0) are kept. The first Qwen4 copies to beat,
+OpenUncensored's and AtomicChat's, are taken apart in the deep dive's Our models section ("Qwen4: the copies to beat").
 
 *In memory of Philipp Emanuel Weidmann, who made Heretic.*
 
