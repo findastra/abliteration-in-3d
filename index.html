@@ -1187,11 +1187,11 @@ a abbr[title],button abbr[title]{cursor:inherit}
 <p>We compared slices of their weights, not every weight: parts of 4 of OpenUncensored&#39;s 78 edited matrices and 6 of AtomicChat&#39;s 122 edited places.</p>
 <p><strong>What OpenUncensored&#39;s edit does</strong></p>
 <p class="label">Variables</p>
-<ul><li><p>W = one stock matrix that writes into the residual stream, such as layer 20&#39;s linear-attention output (2,048 rows × 4,096 columns)</p></li><li><p>B = that layer&#39;s two refusal directions side by side (2,048 rows × 2 columns), from OpenUncensored&#39;s edit file</p></li><li><p>Bᵀ = B turned on its side (2 rows × 2,048 columns)</p></li><li><p>s = the strength, 1.5</p></li><li><p>W′ = the same matrix in OpenUncensored&#39;s copy</p></li></ul>
+<ul><li><p>W = one stock matrix that writes into the residual stream, such as layer 20&#39;s linear-attention output (2,048 rows × 4,096 columns)</p></li><li><p>B = that layer&#39;s two refusal directions side by side (2,048 rows × 2 columns), from OpenUncensored&#39;s edit file</p></li><li><p>Bᵀ = B turned on its side (2 rows × 2,048 columns)</p></li><li><p>s = the strength, 1.5</p></li><li><p>W′ = the same matrix in OpenUncensored&#39;s copy</p></li><li><p>w = one column of W (2,048 numbers)</p></li></ul>
 <p class="label">Equation</p>
 <p class="formula"><code>W′ = W − s × B × Bᵀ × W</code></p>
 <p><strong>Scenario, with round numbers: one column of that matrix</strong></p>
-<ol><li><p>Bᵀ × W picks out how much the column writes along each direction: say 10 along the first and 3 along the second</p></li><li><p>First direction after the edit: 10 − 1.5 × 10 = −5</p></li><li><p>Second direction after the edit: 3 − 1.5 × 3 = −1.5</p></li></ol>
+<ol><li><p>Bᵀ × w = (10, 3): the column writes 10 along the first direction and 3 along the second</p></li><li><p>First direction after the edit: 10 − 1.5 × 10 = −5</p></li><li><p>Second direction after the edit: 3 − 1.5 × 3 = −1.5</p></li></ol>
 <p>The refusal part is taken away and half of it turned around (−0.5 times what it was). Everything at right angles to the two directions is left alone.</p>
 <p><strong>What AtomicChat&#39;s edit does</strong></p>
 <p class="label">Variables</p>
