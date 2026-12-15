@@ -30,6 +30,20 @@ Below the charts, a flow chart shows how Astra Wisp, its mind Wisp and Iris fit 
 The paper's old address, `abliteration-deep-dive-20261121.html`, now opens this same page, at the same section
 when the link names one (`#sources` and the rest).
 
+## Heresiarch
+
+Abliteration in 3D is the scientific documentation and visualization platform of **Heresiarch** (*the founder or
+leader of a heretical movement*), our new project: an independent research continuation inspired by Philipp Emanuel
+Weidmann's [Heretic](https://github.com/p-e-w/heretic). Heresiarch has its own identity: it is not Heretic or Heretic's
+successor, and it is not affiliated with or endorsed by Heretic's author or by the community project that now carries
+Heretic on, [Vinay-Umrethe/heretic](https://github.com/Vinay-Umrethe/heretic). Its research target is Qwen4, pending
+architecture compatibility verification. Its methods, results and charts are written up and drawn here; its code,
+settings and scores are in [heretic-on-strix-halo](https://github.com/findastra/heretic-on-strix-halo) until it has a
+repository of its own. Heretic's attribution and license (AGPL-3.0) are kept. The first Qwen4 copies to beat,
+OpenUncensored's and AtomicChat's, are taken apart in the deep dive's Our models section ("Qwen4: the copies to beat").
+
+*In memory of Philipp Emanuel Weidmann, who made Heretic.*
+
 ## How it's made
 
 One page, `index.html`, with no build step. The charts are drawn with [three.js](https://threejs.org/) r128 (MIT
