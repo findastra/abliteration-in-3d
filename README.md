@@ -1,13 +1,13 @@
-# Abliteration in 3D
+# Heresiarch
 
 *By Astra.*
 
-How we abliterate our own AI models, in one page: the deep dive, with nine charts you can turn right after its
-Summary.
+**Abliteration in 3D**, Heresiarch's documentation: how we abliterate our own AI models, in one page: the deep dive,
+with nine charts you can turn right after its Summary.
 
-**Open it:** https://findastra.github.io/abliteration-in-3d/
+**Open it:** https://findastra.github.io/heresiarch/
 
-[![The Abliteration in 3D page: chart 1, pink and yellow clouds of prompts with the red refusal arrow between them](abliteration-in-3d-20261120.png)](https://findastra.github.io/abliteration-in-3d/)
+[![The Abliteration in 3D page: chart 1, pink and yellow clouds of prompts with the red refusal arrow between them](abliteration-in-3d-20261120.png)](https://findastra.github.io/heresiarch/)
 
 Abliteration takes the "refuse" direction out of a model's weights so it stops saying no. The page is the deep dive
 (what abliteration is, the math, Heretic, what goes wrong, our tests and our machine), and its charts show it step by
